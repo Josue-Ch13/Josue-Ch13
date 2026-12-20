@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36602323/README.md)
+
 ![Cyber Purple technology banner](assets/banner-cyber-purple.png)
 
 # ¡Hola! Soy Josué Chusin 👋
