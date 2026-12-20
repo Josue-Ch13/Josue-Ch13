@@ -1,6 +1,4 @@
-
-![Cyber Purple technology banner](assets/banner-cyber-purple.png)
-
+![Banner tecnológico de Cyber Purple](banner-cyber-purple.png)
 # ¡Hola! Soy Josué Chusin 👋
 
 ### Information Systems Engineering Student | Estudiante de Ingeniería de Sistemas de la Información
