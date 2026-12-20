@@ -1,16 +1,16 @@
-## Hi there 👋
-
-<!--
-**Josue-Ch13/Josue-Ch13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+36707-04467
+78d77-4d307
+1b098-69903
+d9b86-3982c
+fb65d-f817f
+9c075-b408d
+46a83-ce1cf
+7410d-fa933
+8f4ad-416dd
+b8541-6ef57
+d4ad6-27205
+7b7ab-1816e
+6272d-a1a3e
+37bb8-d69a8
+3b695-ad4b9
+75ee3-30431
